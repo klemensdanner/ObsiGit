@@ -1,6 +1,6 @@
 <project name="scribble-fx" default="compile" basedir=".">
 
-  <property name="main.class" value="swj3.gui.ScribbleFX"/>
+  <property name="main.class" value="swj3.threading.GUIThreadJavaFX"/>
 
   <property environment="env"/>
   <property name="jar.name" value="${ant.project.name}.jar"/>

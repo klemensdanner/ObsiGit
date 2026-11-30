@@ -18,7 +18,7 @@ public class PreferencesDialog {
   private final Stage       dialogStage = new Stage();
   private final Preferences preferences;
   private final TextField   segmentLengthField;
-    public void show;
+    //public void show;
 
     public PreferencesDialog(Window owner, Preferences preferences) {
     this.preferences = preferences;
